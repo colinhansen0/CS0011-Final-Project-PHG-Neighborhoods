@@ -19,9 +19,9 @@ Requirements:
   - [2010 Census Block Groups (`colin/2010NeighborhoodBlocks.csv`)](https://data.wprdc.org/dataset/2010-census-block-groups) — City of Pittsburgh list of every census block group and the neighborhood it belongs to. Used to match the walkability data to all 90 Pittsburgh neighborhoods.
 
 ### Sports Courts and Rinks Contribution
-- **Team Member:** Venus Chen (`venus_notebook.ipynb`)
-- **Dataset Used:** [City of Pittsburgh Courts and Rinks](https://data.wprdc.org/dataset/city-of-pittsburgh-courts), published by the City of Pittsburgh through WPRDC. The included `city_courts_rinks.csv` snapshot was retrieved November 29, 2026 and contains 246 facility records.
-- **Metric:** Number of distinct recorded court/rink facility IDs per neighborhood after removing missing IDs/neighborhoods, duplicate IDs, and explicitly inactive records. The 17 records with an unspecified status remain included; the measure is recorded facilities, not verified currently open facilities.
-- **Result:** Squirrel Hill South leads with 26 facilities, followed by Highland Park (20) and Hazelwood (10). This is the winner for this metric only, not the combined group ranking.
-- **Run:** Open `venus_notebook.ipynb` in Jupyter with Python, pandas, and matplotlib, and run all cells from the repository root. The local CSV makes the analysis reproducible without a network connection.
-- **Group integration:** Merge `sports_courts_by_neighborhood.csv` on `neighborhood`; `sports_court_count` is the raw count. It contains 63 observed neighborhoods. Missing neighborhoods have no matching records in this dataset, which is not proof of no real-world courts. Set any zero-fill or scaling rules explicitly when combining metrics.
+- **Team Member:** Venus Chen ([venus/venus_notebook.ipynb](venus/venus_notebook.ipynb))
+- **Dataset:** [City of Pittsburgh Courts and Rinks](https://data.wprdc.org/dataset/city-of-pittsburgh-courts) from WPRDC. The source CSV is in `venus/city_courts_rinks.csv` (downloaded November 29, 2026).
+- **My metric:** The number of recorded courts and rinks in each neighborhood, counting each facility ID once. Records marked inactive are excluded; 17 with an unknown status are included.
+- **Result:** Squirrel Hill South has the most facilities (26), followed by Highland Park (20) and Hazelwood (10). This is the result for my metric, not the group's final ranking.
+- **Files:** The notebook, source data, and `sports_courts_by_neighborhood.csv` are together in `venus/`. The results CSV has counts for 63 neighborhoods and can be joined to the other results using `neighborhood`.
+- **Running it:** Open the notebook and run all cells with Python, pandas, and matplotlib. It works from either the repository root or the `venus/` folder and uses the included data, so no download is needed.
