@@ -1,64 +1,91 @@
-neighborhood,sports_court_count
-Squirrel Hill South,26
-Highland Park,20
-Hazelwood,10
-Allegheny Center,9
-Beltzhoover,9
-Brookline,9
-Troy Hill,8
-Beechview,7
-East Liberty,6
-Lower Lawrenceville,6
-Manchester,6
-Regent Square,6
-Sheraden,6
-South Side Slopes,6
-Bloomfield,5
-Elliott,5
-Greenfield,5
-Mount Washington,5
-South Side Flats,5
-Terrace Village,5
-Lincoln Place,4
-Morningside,4
-Spring Hill-City View,4
-Banksville,3
-Carrick,3
-Crafton Heights,3
-Garfield,3
-Oakwood,3
-Bedford Dwellings,2
-Brighton Heights,2
-Central Northside,2
-Crawford-Roberts,2
-Duquesne Heights,2
-East Carnegie,2
-East Hills,2
-Fairywood,2
-Fineview,2
-Lincoln-Lemington-Belmar,2
-New Homestead,2
-Perry North,2
-Point Breeze,2
-Shadyside,2
-South Oakland,2
-Spring Garden,2
-Stanton Heights,2
-Swisshelm Park,2
-Upper Lawrenceville,2
-West End,2
-Allentown,1
-Bon Air,1
-Central Lawrenceville,1
-Central Oakland,1
-Hays,1
-Homewood West,1
-Larimer,1
-Marshall-Shadeland,1
-Middle Hill,1
-Perry South,1
-Point Breeze North,1
-Polish Hill,1
-Squirrel Hill North,1
-Strip District,1
-Upper Hill,1
+neighborhood,sports_court_count,sports_court_score
+Squirrel Hill South,26,100.0
+Highland Park,20,98.9
+Hazelwood,10,97.8
+Allegheny Center,9,95.6
+Beltzhoover,9,95.6
+Brookline,9,95.6
+Troy Hill,8,93.3
+Beechview,7,92.2
+East Liberty,6,88.3
+Lower Lawrenceville,6,88.3
+Manchester,6,88.3
+Regent Square,6,88.3
+Sheraden,6,88.3
+South Side Slopes,6,88.3
+Bloomfield,5,81.7
+Elliott,5,81.7
+Greenfield,5,81.7
+Mount Washington,5,81.7
+South Side Flats,5,81.7
+Terrace Village,5,81.7
+Lincoln Place,4,76.7
+Morningside,4,76.7
+Spring Hill-City View,4,76.7
+Banksville,3,72.2
+Carrick,3,72.2
+Crafton Heights,3,72.2
+Garfield,3,72.2
+Oakwood,3,72.2
+Bedford Dwellings,2,58.3
+Brighton Heights,2,58.3
+Central Northside,2,58.3
+Crawford-Roberts,2,58.3
+Duquesne Heights,2,58.3
+East Carnegie,2,58.3
+East Hills,2,58.3
+Fairywood,2,58.3
+Fineview,2,58.3
+Lincoln-Lemington-Belmar,2,58.3
+New Homestead,2,58.3
+Perry North,2,58.3
+Point Breeze,2,58.3
+Shadyside,2,58.3
+South Oakland,2,58.3
+Spring Garden,2,58.3
+Stanton Heights,2,58.3
+Swisshelm Park,2,58.3
+Upper Lawrenceville,2,58.3
+West End,2,58.3
+Allentown,1,38.9
+Bon Air,1,38.9
+Central Lawrenceville,1,38.9
+Central Oakland,1,38.9
+Hays,1,38.9
+Homewood West,1,38.9
+Larimer,1,38.9
+Marshall-Shadeland,1,38.9
+Middle Hill,1,38.9
+Perry South,1,38.9
+Point Breeze North,1,38.9
+Polish Hill,1,38.9
+Squirrel Hill North,1,38.9
+Strip District,1,38.9
+Upper Hill,1,38.9
+Allegheny West,0,15.6
+Arlington,0,15.6
+Arlington Heights,0,15.6
+Bluff,0,15.6
+California-Kirkbride,0,15.6
+Central Business District,0,15.6
+Chartiers City,0,15.6
+Chateau,0,15.6
+East Allegheny,0,15.6
+Esplen,0,15.6
+Friendship,0,15.6
+Glen Hazel,0,15.6
+Homewood North,0,15.6
+Homewood South,0,15.6
+Knoxville,0,15.6
+Mt. Oliver,0,15.6
+North Oakland,0,15.6
+North Shore,0,15.6
+Northview Heights,0,15.6
+Overbrook,0,15.6
+Ridgemont,0,15.6
+South Shore,0,15.6
+St. Clair,0,15.6
+Summer Hill,0,15.6
+West Oakland,0,15.6
+Westwood,0,15.6
+Windgap,0,15.6
