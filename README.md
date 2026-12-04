@@ -25,3 +25,19 @@ Requirements:
 - **Result:** Squirrel Hill South has the most facilities (26), followed by Highland Park (20) and Hazelwood (10). This is the result for my metric, not the group's final ranking.
 - **Files:** The notebook, source data, and `sports_courts_by_neighborhood.csv` are together in `venus/`. The results CSV has `neighborhood`, `sports_court_count`, and `sports_court_score` for all 90 city neighborhoods and can be joined using `neighborhood`. The 27 neighborhoods without matching inventory records have a recorded count of 0. The neighborhood list comes from `colin/2010NeighborhoodBlocks.csv`, excluding Mount Oliver Borough. Before combining, Colin's scores should also be recalculated without that borough so all metrics use the same city neighborhood list.
 - **Running it:** Open the notebook and run all cells with Python, pandas, and matplotlib. It works from either the repository root or the `venus/` folder and uses the included data, so no download is needed.
+
+### Playground Equipment Contribution
+**Team Member:** Riswanth Haris Sundaresh Babu  - `RIS350@pitt.edu` (`Riswanth/PittsburghPlaygroundAnalysis.ipynb`)
+- **Dataset:** [Playground Equipment](https://data.wprdc.org/dataset/playground-equipment) - City Of Pittsburgh list of public playground equipment in nearby neighborhoods. Used for data analysis in PittsburghPlaygroundAnalysis.ipynb
+- **My metric:** A weighted score out of 68 points, which combines the 3 different ranked categories
+1. **Equipment Count (50% weight):** Total number of playground equipments in each neighborhood. ('(68 - rank + 1) * 0.5').
+2. **Equipment Variety (30% weight):** Number of distinct equipment categories out of 8.
+3. **ADA Accessibility (20% weight)** Proportion of a each neighborhoods playground equipment that is ADA accessible.
+
+ 
+- **Result:**
+  1. Squirrel Hill South ranks 1st with 60.6 points. ranking first in equipments category and the variety of equipments.
+  2. Elliott ranks 2nd overall, with its best performance in ADA accessibility and Number of overall equipments.
+  3. South Side Slopes ranks third overall with its best performance in number of equipments.
+- **Files:** The data is in `playgroundequipment.csv`. The Analysis is completed in `Riswanth/PittsburghPlaygroundAnalysis.ipynb`. This dataset consists of 68 pittsburgh neighborhoods, and ranks them based on playground equipments.
+- **Running it:** Open notebook and run cells from top to bottom. 
