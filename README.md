@@ -16,7 +16,7 @@ Requirements:
   - [2010 Census Block Groups (`colin/2010NeighborhoodBlocks.csv`)](https://data.wprdc.org/dataset/2010-census-block-groups) — City of Pittsburgh list of every census block group and the neighborhood it belongs to. Used to match the walkability data to all 90 Pittsburgh neighborhoods.
 
 ### Sports Courts and Rinks Contribution
-- **Team Member:** Venus Chen ([venus/venus_notebook.ipynb](venus/venus_notebook.ipynb))
+- **Team Member:** Venus Chen — `xic204@pitt.edu` ([venus/venus_notebook.ipynb](venus/venus_notebook.ipynb))
 - **Dataset:** [City of Pittsburgh Courts and Rinks](https://data.wprdc.org/dataset/city-of-pittsburgh-courts) from WPRDC. The source CSV is in `venus/city_courts_rinks.csv` (downloaded November 29, 2026).
 - **My metric:** The number of recorded courts and rinks in each neighborhood, counting each facility ID once. Records marked inactive are excluded; 17 with an unknown status are included. Counts are converted to percentile scores using `rank(method="average", pct=True) * 100`, rounded to one decimal, matching Colin's ranking method. Tied counts get the same score; the lowest score is not necessarily 0.
 - **Result:** Squirrel Hill South has the most facilities (26), followed by Highland Park (20) and Hazelwood (10). This is the result for my metric, not the group's final ranking.
