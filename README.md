@@ -18,6 +18,7 @@ Final group project for course CS0011 where we analyze various datasets regardin
 - **Datasets Used:**
   - [Sidewalk to Street "Walkability" Ratio (`colin/sidewalkstreetratioupload.csv`)](https://data.wprdc.org/dataset/sidewalk-to-street-walkability-ratio) — Total sidewalk and street length for every census block group in Allegheny County (2021), with trails, crosswalks, highways, and alleys excluded. Used to calculate a sidewalk-to-street ratio for each Pittsburgh neighborhood, where a higher ratio means more walkable.
   - [2010 Census Block Groups (`colin/2010NeighborhoodBlocks.csv`)](https://data.wprdc.org/dataset/2010-census-block-groups) — City of Pittsburgh list of every census block group and the neighborhood it belongs to. Used to match the walkability data to all 90 Pittsburgh neighborhoods.
+  - **Result:** Bedford Dwellings has the highest sidewalk-to-street ratio (6.6), followed by Allegheny Center (3.2) and Northview Heights (2.7).
 
 ### Sports Courts and Rinks Contribution
 - **Team Member:** Venus Chen ([venus/venus_notebook.ipynb](venus/venus_notebook.ipynb))
