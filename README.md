@@ -2,15 +2,15 @@
 Final group project for course CS0011 where we analyze various datasets regarding neighborhoods around the city of Pittsburgh PA to come to a conclusion on which neighborhood is best for our metric of choice.
 
 **Team Name:** Pittsburgh Explorers
-**Canvas Group:** [Final Project Group #]
+**Canvas Group:** 36
 
 **Final Presentation Notebook:** [`group_final_notebook_v2.ipynb`](group_final_notebook_v2.ipynb)
 
 | Member | Email | Submetric | Notebook |
 |---|---|---|---|
 | Colin Hansen | colinhansen0@gmail.com | Walkability | `colin/colin_notebook.ipynb` |
-| Venus Chen | [EMAIL] | Sports courts and rinks | `venus/venus_notebook.ipynb` |
-| Riswanth Haris Sundaresh Babu | RIS350@pitt.edu | Playground equipment | `riswanth/[NOTEBOOK NAME].ipynb` |
+| Venus Chen | XIC204@pitt.edu | Sports courts and rinks | `venus/venus_notebook.ipynb` |
+| Riswanth Haris Sundaresh Babu | RIS350@pitt.edu | Playground equipment | `riswanth/riswanth_notebook.ipynb` |
 | Rahul Basnet | rahulbasnet634@gmail.com | Drinking fountains | `rahul/rahul_notebook.ipynb` |
 
 ### Walkability Contribution
@@ -18,7 +18,7 @@ Final group project for course CS0011 where we analyze various datasets regardin
 - **Datasets Used:**
   - [Sidewalk to Street "Walkability" Ratio (`colin/sidewalkstreetratioupload.csv`)](https://data.wprdc.org/dataset/sidewalk-to-street-walkability-ratio) — Total sidewalk and street length for every census block group in Allegheny County (2021), with trails, crosswalks, highways, and alleys excluded. Used to calculate a sidewalk-to-street ratio for each Pittsburgh neighborhood, where a higher ratio means more walkable.
   - [2010 Census Block Groups (`colin/2010NeighborhoodBlocks.csv`)](https://data.wprdc.org/dataset/2010-census-block-groups) — City of Pittsburgh list of every census block group and the neighborhood it belongs to. Used to match the walkability data to all 90 Pittsburgh neighborhoods.
-  - **Result:** Bedford Dwellings has the highest sidewalk-to-street ratio (6.6), followed by Allegheny Center (3.2) and Northview Heights (2.7).
+- **Result:** Bedford Dwellings has the highest sidewalk-to-street ratio (6.6), followed by Allegheny Center (3.2) and Northview Heights (2.7).
 
 ### Sports Courts and Rinks Contribution
 - **Team Member:** Venus Chen ([venus/venus_notebook.ipynb](venus/venus_notebook.ipynb))
@@ -34,8 +34,8 @@ Final group project for course CS0011 where we analyze various datasets regardin
 - **Result:** Squirrel Hill South has the most, with 14 active drinking fountains.
 
 ### Playground Equipment Contribution
-**Team Member:** Riswanth Haris Sundaresh Babu  - `RIS350@pitt.edu` (`Riswanth/PittsburghPlaygroundAnalysis.ipynb`)
-- **Dataset:** [Playground Equipment](https://data.wprdc.org/dataset/playground-equipment) - City Of Pittsburgh list of public playground equipment in nearby neighborhoods. Used for data analysis in PittsburghPlaygroundAnalysis.ipynb
+**Team Member:** Riswanth Haris Sundaresh Babu  - `RIS350@pitt.edu` (`riswanth/riswanth_notebook.ipynb`)
+- **Dataset:** [Playground Equipment](https://data.wprdc.org/dataset/playground-equipment) - City Of Pittsburgh list of public playground equipment in nearby neighborhoods. Used for data analysis in riswanth_notebook.ipynb.
 - **My metric:** A weighted score out of 68 points, which combines the 3 different ranked categories
 1. **Equipment Count (50% weight):** Total number of playground equipments in each neighborhood. ('(68 - rank + 1) * 0.5').
 2. **Equipment Variety (30% weight):** Number of distinct equipment categories out of 8.
@@ -45,5 +45,5 @@ Final group project for course CS0011 where we analyze various datasets regardin
   1. Squirrel Hill South ranks 1st with 60.6 points. ranking first in equipments category and the variety of equipments.
   2. Elliott ranks 2nd overall, with its best performance in ADA accessibility and Number of overall equipments.
   3. South Side Slopes ranks third overall with its best performance in number of equipments.
-- **Files:** The data is in `playgroundequipment.csv`. The Analysis is completed in `Riswanth/PittsburghPlaygroundAnalysis.ipynb`. This dataset consists of 68 pittsburgh neighborhoods, and ranks them based on playground equipments.
+- **Files:** The data is in `playgroundequipment.csv`. The Analysis is completed in `riswanth/riswanth_notebook.ipynb`. This dataset consists of 68 pittsburgh neighborhoods, and ranks them based on playground equipments.
 - **Running it:** Open notebook and run cells from top to bottom.
