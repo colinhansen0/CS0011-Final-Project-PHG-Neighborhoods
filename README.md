@@ -1,13 +1,17 @@
 # CS0011-Final-Project-PHG-Neighborhoods
 Final group project for course CS0011 where we analyze various datasets regarding neighborhoods around the city of Pittsburgh PA to come to a conclusion on which neighborhood is best for our metric of choice.
 
-Requirements:
-  A Readme that contains:
-  Team name
-  Team members and their email addresses
-  Description and links to the datasets used
-  A one sentence overview of your repository, meant for someone who is not familiar with the project
+**Team Name:** Pittsburgh Explorers
+**Canvas Group:** [Final Project Group #]
 
+**Final Presentation Notebook:** [`group_final_notebook_v2.ipynb`](group_final_notebook_v2.ipynb)
+
+| Member | Email | Submetric | Notebook |
+|---|---|---|---|
+| Colin Hansen | colinhansen0@gmail.com | Walkability | `colin/colin_notebook.ipynb` |
+| Venus Chen | [EMAIL] | Sports courts and rinks | `venus/venus_notebook.ipynb` |
+| Riswanth Haris Sundaresh Babu | RIS350@pitt.edu | Playground equipment | `riswanth/[NOTEBOOK NAME].ipynb` |
+| Rahul Basnet | rahulbasnet634@gmail.com | Drinking fountains | `rahul/rahul_notebook.ipynb` |
 
 ### Walkability Contribution
 - **Team Member:** Colin Hansen — `colinhansen0@gmail.com` (`colin/colin_notebook.ipynb`)
@@ -16,7 +20,7 @@ Requirements:
   - [2010 Census Block Groups (`colin/2010NeighborhoodBlocks.csv`)](https://data.wprdc.org/dataset/2010-census-block-groups) — City of Pittsburgh list of every census block group and the neighborhood it belongs to. Used to match the walkability data to all 90 Pittsburgh neighborhoods.
 
 ### Sports Courts and Rinks Contribution
-- **Team Member:** Venus Chen — `xic204@pitt.edu` ([venus/venus_notebook.ipynb](venus/venus_notebook.ipynb))
+- **Team Member:** Venus Chen ([venus/venus_notebook.ipynb](venus/venus_notebook.ipynb))
 - **Dataset:** [City of Pittsburgh Courts and Rinks](https://data.wprdc.org/dataset/city-of-pittsburgh-courts) from WPRDC. The source CSV is in `venus/city_courts_rinks.csv` (downloaded November 29, 2026).
 - **My metric:** The number of recorded courts and rinks in each neighborhood, counting each facility ID once. Records marked inactive are excluded; 17 with an unknown status are included. Counts are converted to percentile scores using `rank(method="average", pct=True) * 100`, rounded to one decimal, matching Colin's ranking method. Tied counts get the same score; the lowest score is not necessarily 0.
 - **Result:** Squirrel Hill South has the most facilities (26), followed by Highland Park (20) and Hazelwood (10). This is the result for my metric, not the group's final ranking.
@@ -36,10 +40,9 @@ Requirements:
 2. **Equipment Variety (30% weight):** Number of distinct equipment categories out of 8.
 3. **ADA Accessibility (20% weight)** Proportion of a each neighborhoods playground equipment that is ADA accessible.
 
- 
 - **Result:**
   1. Squirrel Hill South ranks 1st with 60.6 points. ranking first in equipments category and the variety of equipments.
   2. Elliott ranks 2nd overall, with its best performance in ADA accessibility and Number of overall equipments.
   3. South Side Slopes ranks third overall with its best performance in number of equipments.
 - **Files:** The data is in `playgroundequipment.csv`. The Analysis is completed in `Riswanth/PittsburghPlaygroundAnalysis.ipynb`. This dataset consists of 68 pittsburgh neighborhoods, and ranks them based on playground equipments.
-- **Running it:** Open notebook and run cells from top to bottom. 
+- **Running it:** Open notebook and run cells from top to bottom.
